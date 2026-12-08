@@ -1,5 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
 while(True):
 	print("    {#}  Welcome to THE  CALCULATOR by BeastN!\n")
 	print("Please select your sign from these to initiate calculating:\n") 
